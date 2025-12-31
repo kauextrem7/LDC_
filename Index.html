@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LDC — Legado do Crime</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --red-bright: #ff0000;
+            --red-dark: #800000;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        
+        body { 
+            background-color: #000000; 
+            color: #fff; 
+            font-family: 'Inter', sans-serif; 
+            line-height: 1.5; 
+        }
+
+        /* AVISO DE ENTRADA */
+        .alert-banner {
+            background: var(--red-dark);
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            font-size: 11px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* NAVEGAÇÃO */
+        nav { 
+            display: flex; justify-content: center; padding: 15px 0; 
+            background: #000; gap: 20px; border-bottom: 1px solid #111;
+        }
+        nav a { color: #fff; text-decoration: none; font-size: 10px; font-weight: 700; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--red-bright); }
+
+        /* HERO SECTION */
+        .hero { padding: 60px 20px 40px; text-align: center; }
+        .hero-badge { 
+            display: inline-block; border: 1px solid var(--red-dark); 
+            padding: 5px 12px; color: var(--red-bright); 
+            font-weight: 700; margin-bottom: 20px; font-size: 10px;
+        }
+        .hero h1 { font-size: 45px; font-weight: 900; text-transform: uppercase; line-height: 1; }
+        .hero h1 span { color: var(--red-bright); display: block; }
+        .hero-subtext { font-size: 14px; color: #ccc; margin-top: 15px; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        .section-title { color: var(--red-bright); font-size: 18px; font-weight: 900; text-transform: uppercase; margin: 50px 0 20px; }
+
+        /* CARDS GERAIS */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; }
+        .card { background: #050505; border: 1px solid #111; padding: 25px; transition: 0.3s; }
+        .card:hover { border-color: var(--red-bright); transform: translateY(-3px); }
+        .card h3 { font-size: 14px; margin-bottom: 10px; font-weight: 900; }
+        .card p, .card li { font-size: 13px; color: #888; }
+        .card ul { list-style: none; margin-top: 10px; }
+        .card li { margin-bottom: 5px; display: flex; gap: 8px; }
+
+        /* PUNIÇÕES */
+        .punish-bar { 
+            padding: 12px; margin-bottom: 8px; border-left: 3px solid var(--red-bright); 
+            background: #050505; font-size: 13px; font-weight: 700; 
+        }
+
+        /* AVALIAÇÃO E PROGRESSO (image_58168e.png) */
+        .progresso-item {
+            background: #050505; border: 1px solid #111; padding: 15px 25px;
+            display: flex; align-items: center; gap: 15px; margin-bottom: 10px;
+        }
+        .progresso-info h3 { font-size: 14px; margin-bottom: 3px; }
+        .progresso-info p { font-size: 12px; color: #777; }
+
+        /* FINAL */
+        .final { text-align: center; padding: 60px 20px; border-top: 1px solid #111; margin-top: 50px; }
+        .final-logo { color: var(--red-bright); font-size: 60px; font-weight: 900; margin-bottom: 10px; }
+        .btn-discord { 
+            display: inline-block; background: #ff0000; color: #fff; 
+            padding: 12px 35px; text-decoration: none; font-weight: 900; 
+            font-size: 11px; text-transform: uppercase; margin-top: 20px;
+        }
+        .final-img { width: 100%; max-width: 600px; margin-top: 40px; border: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+<div class="alert-banner">
+    ⚠️ ATENÇÃO: AMBIENTE FICTÍCIO DESTINADO AO ROLEPLAY (RIO DE JANEIRO)
+</div>
+
+<nav>
+    <a href="#historia">História</a>
+    <a href="#recrutamento">Recrutamento</a>
+    <a href="#conduta">Conduta</a>
+    <a href="#progresso">Avaliação</a>
+    <a href="#punicioes">Disciplina</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-badge">RECRUTAMENTO ABERTO</div>
+    <h1>LEGADO DO <span>CRIME</span></h1>
+    <p class="hero-subtext">Das sombras nasceu o nome que impõe respeito nas ruas.</p>
+</section>
+
+<div class="container">
+    
+    <section id="historia">
+        <h2 class="section-title">Nossa História</h2>
+        <div class="card" style="text-align: center;">
+            <p>Nas vielas do Rio de Janeiro, surgiu o Legado.</p>
+            <p style="margin: 10px 0; font-weight: 900; color: var(--red-bright);">AQUI É O LEGADO DO CRIME.</p>
+            <p style="font-size: 12px; font-style: italic;">Forjado no sangue. Mantido pela honra. Temido pelo nome.</p>
+        </div>
+    </section>
+
+    <section id="recrutamento">
+        <h2 class="section-title">Recrutamento</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Requisitos Básicos</h3>
+                <ul>
+                    <li>🎙️ Microfone de qualidade</li>
+                    <li>🧠 Conhecimento das regras de RP</li>
+                    <li>🤝 Respeito à Hierarquia</li>
+                    <li>🔥 Disponibilidade para ações</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>O que oferecemos</h3>
+                <ul>
+                    <li>⚔️ Experiência imersiva no RJ</li>
+                    <li>💰 Divisão justa de lucros</li>
+                    <li>👊 Reconhecimento por mérito</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="conduta">
+        <h2 class="section-title">Conduta Geral</h2>
+        <div class="grid">
+            <div class="card"><h3>Respeito</h3><p>Trate todos com respeito. Arrogância gera expulsão.</p></div>
+            <div class="card"><h3>Sigilo</h3><p>Nada do servidor sai para fora. Vazamento é ban.</p></div>
+            <div class="card"><h3>Paz</h3><p>Espaço de união, não de briga ou provocações.</p></div>
+            <div class="card"><h3>Lealdade</h3><p>Comprometimento e foco absoluto na LDC.</p></div>
+            <div class="card"><h3>Ordens</h3><p>Siga as instruções dos superiores com maturidade.</p></div>
+            <div class="card"><h3>Fair Play</h3><p>Nada de trapaças ou quebra de RP.</p></div>
+            <div class="card"><h3>Postura</h3><p>Sua atitude define sua permanência.</p></div>
+        </div>
+    </section>
+
+    <section id="progresso">
+        <h2 class="section-title">Avaliação e Progresso</h2>
+        <div class="progresso-item">
+            <span>⚔️</span>
+            <div class="progresso-info">
+                <h3>Conquista de Cargos</h3>
+                <p>Cargos são conquistados por lealdade e presença.</p>
+            </div>
+        </div>
+        <div class="progresso-item">
+            <span>🤝</span>
+            <div class="progresso-info">
+                <h3>Espírito de Equipe</h3>
+                <p>Coopere para mostrar que tem o DNA do Legado.</p>
+            </div>
+        </div>
+        <div class="progresso-item">
+            <span>🎭</span>
+            <div class="progresso-info">
+                <h3>Qualidade de RP</h3>
+                <p>Sua atuação define se está pronto para o nome.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="punicioes">
+        <h2 class="section-title">Punições e Disciplina</h2>
+        <div class="punish-bar">⚠️ ADVERTÊNCIA — Falhas leves de conduta</div>
+        <div class="punish-bar">🚫 SUSPENSÃO — Reincidência ou falta de postura</div>
+        <div class="punish-bar" style="border-color: #fff;">💀 BANIMENTO — Traição ou quebra grave de regras</div>
+    </section>
+</div>
+
+<section class="final" id="discord">
+    <div class="final-logo">LDC</div>
+    <h2 style="font-size: 22px;">PRONTO PARA ENTRAR?</h2>
+    <p style="font-size: 13px; color: #888;">A lealdade é eterna. A fraqueza é mortal.</p>
+    <a href="https://discord.gg/zZMa4WkSNp" class="btn-discord">Entrar no Discord →</a>
+    <div class="final-img-box"><img src="https://i.postimg.cc/1zCR0jcr/Foto-LDC.png" class="final-img"></div>
+</section>
+
+</body>
+</html>
